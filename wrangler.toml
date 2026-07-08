@@ -1,0 +1,3 @@
+name = "ssrf-exfil"
+main = "ssrf-worker.js"
+compatibility_date = "2024-04-01"
